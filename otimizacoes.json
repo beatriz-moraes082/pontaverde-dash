@@ -3,6 +3,64 @@
 {
 "tipo": "status",
 "cat": "Pausas e ativações",
+"obj": "120255683766620066",
+"nome": "14/11/26 - Sabores da Gastronomia",
+"campanha": "Fundo de Funil | Leads - Mensagem | Ongoing",
+"nivel": "anúncio",
+"de": null,
+"para": "on",
+"unidade": "Fateixa",
+"canal": "Meta",
+"quando": "2026-12-04 09:30",
+"id": "b3fa6c0896d59e2f",
+"trilha": false
+},
+{
+"tipo": "novo_anuncio",
+"cat": "Criativos",
+"obj": "120255683766620066",
+"nome": "14/11/26 - Sabores da Gastronomia",
+"campanha": "Fundo de Funil | Leads - Mensagem | Ongoing",
+"nivel": "anúncio",
+"unidade": "Fateixa",
+"canal": "Meta",
+"quando": "2026-12-04 09:23",
+"id": "0e9ee73ef784a5bb",
+"trilha": true
+},
+{
+"tipo": "status",
+"cat": "Pausas e ativações",
+"obj": "120255191717290066",
+"nome": "29/10/26 - Brinde de Drinks",
+"campanha": "Fundo de Funil | Leads - Mensagem | Ongoing",
+"nivel": "anúncio",
+"de": null,
+"para": "off",
+"unidade": "Fateixa",
+"canal": "Meta",
+"quando": "2026-12-04 09:16",
+"id": "b0dd27e4501e861e",
+"trilha": true
+},
+{
+"tipo": "status",
+"cat": "Pausas e ativações",
+"obj": "120255191717290066",
+"nome": "29/10/26 - Brinde de Drinks",
+"campanha": "Fundo de Funil | Leads - Mensagem | Ongoing",
+"nivel": "anúncio",
+"de": "on",
+"para": null,
+"unidade": "Fateixa",
+"canal": "Meta",
+"quando": "2026-12-04 09:16",
+"id": "149ac760ea5cddb2",
+"trilha": true
+},
+{
+"tipo": "status",
+"cat": "Pausas e ativações",
 "obj": "6952102576696",
 "nome": "Fundo de Funil | Vendas/Site | Ongoing | 24/03/26",
 "campanha": "Fundo de Funil | Vendas/Site | Ongoing | 24/03/26",
@@ -178060,6 +178118,8 @@
 "120205712444530066": "HPV | F6 | FATEIXA | HOT-COLD | ALCANCE | | 2024-01-02"
 },
 "anuncio": {
+"120255683766620066": "120250260271550066",
+"120255191717290066": "120250260271550066",
 "120254591513480066": "120250260271550066",
 "120254592328090066": "120253446320500066",
 "120255191715870066": "120253446320500066",
@@ -178068,7 +178128,6 @@
 "120255191712590066": "120253446320500066",
 "120255191717490066": "120250260271550066",
 "120255191718060066": "120250260271550066",
-"120255191717290066": "120250260271550066",
 "120255191714920066": "120253446320500066",
 "120254591513460066": "120250260271550066",
 "120254591513500066": "120250260271550066",
@@ -178216,9 +178275,9 @@
 }
 },
 "coleta": {
-"meta": "2026-12-04T07:54-03:00",
-"google": "2026-12-04T07:54-03:00",
-"clickup": "2026-12-04T07:54-03:00"
+"meta": "2026-12-05T00:17-03:00",
+"google": "2026-12-05T00:17-03:00",
+"clickup": "2026-12-05T00:17-03:00"
 },
 "google_desde": "2026-10-01",
 "meta_desde": "2026-01-01",
