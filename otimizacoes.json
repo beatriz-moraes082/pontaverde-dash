@@ -1,6 +1,20 @@
 {
 "eventos": [
 {
+"tipo": "palavra",
+"cat": "Palavras-chave",
+"obj": "customers/9394156601/adGroupCriteria/194370967569~24801299735",
+"nome": "onde ficar em maceió",
+"campanha": "PVM | Search | Produto | 14/01/25",
+"nivel": "campanha",
+"rotulo": "palavra-chave adicionada",
+"unidade": "Maceió",
+"canal": "Google",
+"quando": "2026-12-11 10:31",
+"id": "fc7af3ebc02ac650",
+"trilha": true
+},
+{
 "tipo": "status",
 "cat": "Pausas e ativações",
 "obj": "52587880937700",
@@ -183022,9 +183036,9 @@
 }
 },
 "coleta": {
-"meta": "2026-12-11T00:00-03:00",
-"google": "2026-12-11T00:00-03:00",
-"clickup": "2026-12-11T00:00-03:00"
+"meta": "2026-12-12T00:00-03:00",
+"google": "2026-12-12T00:00-03:00",
+"clickup": "2026-12-12T00:00-03:00"
 },
 "google_desde": "2026-10-01",
 "meta_desde": "2026-01-01",
@@ -183140,7 +183154,7 @@
 {
 "u": "Francês",
 "n": "Réveillon 2027: como foi e como será",
-"s": "alteração",
+"s": "aprovação",
 "tipo": "Motion",
 "criado": "2026-11-23",
 "prazo": "2026-12-10",
@@ -183152,7 +183166,7 @@
 "s": "aprovação",
 "tipo": "Motion",
 "criado": "2026-11-23",
-"prazo": null,
+"prazo": "2026-12-11",
 "feito": null
 },
 {
